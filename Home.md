@@ -12,4 +12,5 @@ Aparently i cannot add a Table of contents at least not right away, may need to 
 
 ### Here comes the rocket man
 ![Rocket man](https://github.com/inaki-tno/wiki-test/test.png)
-![Img](https://github.com/inaki-tno/wiki-test/test.png)
+![Img](test.png)
+![Img](wiki-test/test.png)
