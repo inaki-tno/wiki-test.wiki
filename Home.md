@@ -12,3 +12,4 @@ Aparently i cannot add a Table of contents at least not right away, may need to 
 
 ### Here comes the rocket man
 [[https://github.com/inaki-tno/wiki-test/blob/master/test.png|alt=octocat]]
+[Edit](https://www.draw.io/#Hinaki-tno%2Fwiki-test%2Fmaster%2Ftest.drawio)
